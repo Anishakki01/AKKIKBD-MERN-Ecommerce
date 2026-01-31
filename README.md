@@ -157,4 +157,4 @@ It is a performance-focused, SEO-ready, scalable ecommerce platform built to ref
 👨‍💻 Author
 
 Anish Choudhary
-B.Tech CSE | MERN Stack Developer
+B.Tech CSE | FULL Stack WEB Developer
